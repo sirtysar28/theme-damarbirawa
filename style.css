@@ -1,0 +1,39 @@
+/*
+Theme Name: Damar Birawa V2
+Theme URI: https://www.damarbirawa.com
+Author: Trijaya Solution
+Author URI: https://trijayasolution.com
+Description: Theme WordPress versi 2 untuk Damar Birawa — mengadopsi gaya desain konsultan perizinan modern: font Outfit & Open Sans, warna navy #205877, aksen oranye #FF9F00, kartu membulat. Semua section homepage dapat diedit via Customizer atau sepenuhnya dengan Elementor. Logo & favicon dapat dikustomisasi.
+Version: 2.2.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: damarbirawa-v2
+Tags: business, corporate, one-column, two-columns, custom-colors, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+
+Changelog:
+  2.2.0 - Parallax antar section saat scroll (hero media, chip, background foto,
+          badge pengalaman) — berbasis rAF + translate3d, otomatis nonaktif bila
+          user memilih "reduce motion", kecepatan diperhalus di layar HP
+        - Reveal on scroll kini dengan efek stagger (kartu muncul berurutan)
+          dan target diperluas (judul section, info penawaran, CTA)
+        - Animasi masuk hero berurutan (cascade) saat halaman dibuka
+        - Mobile: input form 16px (cegah auto-zoom iOS), mobile menu dibatasi
+          tinggi + bisa digulir + animasi slide, logo/header ringkas,
+          tombol full-width di layar <= 520px, padding kartu/accordion/foter
+          dirapatkan, hero media lebih pendek, pengaman overflow-x (clip)
+  2.1.0 - Background hero: gradasi/gambar/video mp4/YouTube + overlay kustom (warna & opasitas)
+        - 44 logo klien proyek terpasang default di section Klien Kami
+        - Tombol "Konsultasi Gratis" topbar dihapus (fokus CTA di menu utama)
+        - Fix: konten repeater (kata hero, pills, layanan, FAQ, dll.) kini tampil
+          sebelum user menyimpan Customizer (fallback default theme)
+        - Marquee klien diperlambat (140s) + will-change agar halus
+  2.0.0 - Rilis awal
+*/
+
+/*
+ * Semua style utama ada di assets/css/main.css
+ * File ini wajib ada sebagai identitas theme WordPress.
+ */

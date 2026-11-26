@@ -1,0 +1,82 @@
+/* Damar Birawa V2 — Customizer Repeater CSS */
+.dbv2-repeater {
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+	margin: 8px 0;
+}
+.dbv2-repeater-row {
+	border-bottom: 1px solid #dcdcde;
+}
+.dbv2-repeater-row:last-child {
+	border-bottom: none;
+}
+.dbv2-repeater-row-head {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 10px;
+	background: #f6f7f7;
+	cursor: move;
+}
+.dbv2-repeater-row-title {
+	flex: 1;
+	font-weight: 600;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.dbv2-repeater-toggle {
+	cursor: pointer;
+	color: #787c82;
+}
+.dbv2-repeater-remove {
+	cursor: pointer;
+	color: #b32d2e;
+	border: 0;
+	background: none;
+}
+.dbv2-repeater-row-body {
+	display: none;
+	padding: 12px;
+	border-top: 1px solid #e2e4e7;
+}
+.dbv2-repeater-row.open .dbv2-repeater-row-body {
+	display: block;
+}
+.dbv2-repeater-row.open .dbv2-repeater-toggle {
+	transform: rotate(180deg);
+}
+.dbv2-repeater-field {
+	margin-bottom: 12px;
+}
+.dbv2-repeater-field:last-child {
+	margin-bottom: 0;
+}
+.dbv2-repeater-field-label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+.dbv2-repeater-field input[type=text],
+.dbv2-repeater-field input[type=url],
+.dbv2-repeater-field input[type=email],
+.dbv2-repeater-field input[type=tel],
+.dbv2-repeater-field input[type=number],
+.dbv2-repeater-field select,
+.dbv2-repeater-field textarea {
+	width: 100%;
+}
+.dbv2-repeater-image-preview img {
+	max-width: 100%;
+	height: auto;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	margin-bottom: 6px;
+}
+.dbv2-repeater-add {
+	margin-top: 4px !important;
+}
+.dbv2-repeater-value.hidden {
+	display: none;
+}
